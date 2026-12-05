@@ -1,0 +1,1 @@
+class Day5Test : StatefulPuzzleTest<Day5, Int, Int>(Day5::class, 4268, 35332647)
