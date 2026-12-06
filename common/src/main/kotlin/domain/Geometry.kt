@@ -31,9 +31,14 @@ fun <T> Array<Array<T>>.setValueTo(position: Position, value: T) {
 }
 
 data class Vector(val dx: Int, val dy: Int) {
-    fun invert() = Vector(-dx, -dy)
+    fun identity() = Vector(dx, dy)
+    fun rotate180() = Vector(-dx, -dy)
     fun rotateClockwise() = Vector(-dy, dx)
     fun rotateCounterClockwise() = Vector(dy, -dx)
+    fun flipX() = Vector(dx, -dy)
+    fun flipY() = Vector(-dx, dy)
+    fun flipXY() = Vector(dy, dx)
+    fun flipYX() = Vector(-dy, -dx)
 }
 
 data class Point(val x: Long, val y: Long) {

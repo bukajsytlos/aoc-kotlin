@@ -1,0 +1,1 @@
+class Day6Test : StatefulPuzzleTest<Day6, Int, String>(Day6::class, 6, "0", false)
