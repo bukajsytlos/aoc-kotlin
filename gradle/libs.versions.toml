@@ -7,9 +7,9 @@ kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", versi
 
 [versions]
 
-kotlin = "2.2.21"
-kotlin-serialization-json = "1.9.0"
-kotest = "6.0.5"
+kotlin = "2.5.0"
+kotlin-serialization-json = "1.13.0"
+kotest = "6.2.7"
 
 [libraries]
 
