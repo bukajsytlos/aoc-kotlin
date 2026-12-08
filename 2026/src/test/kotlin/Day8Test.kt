@@ -1,0 +1,1 @@
+class Day8Test : StatefulPuzzleTest<Day8, String, String>(Day8::class, "dceacbed", "edebcaac")
