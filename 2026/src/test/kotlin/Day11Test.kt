@@ -1,0 +1,1 @@
+class Day11Test : StatefulPuzzleTest<Day11, Long, Long>(Day11::class, 3545L, 40L, false)
